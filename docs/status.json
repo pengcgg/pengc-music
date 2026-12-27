@@ -8,7 +8,7 @@
     "file": "dist/墨澜_v2.4.0_存活版.js",
     "verified": true
   },
-  "generatedAt": "2026-12-27T23:10:48+08:00",
+  "generatedAt": "2026-12-28T06:14:58+08:00",
   "platforms": [
     {
       "alive": 5,
@@ -18,7 +18,7 @@
           "hosts": [
             "molan.guoyue2010.cn"
           ],
-          "ms": 981,
+          "ms": 743,
           "name": "QMCv2 QQ",
           "note": null,
           "paths": [
@@ -31,7 +31,7 @@
           "hosts": [
             "api.vkeys.cn"
           ],
-          "ms": 1195,
+          "ms": 2488,
           "name": "落月v2",
           "note": null,
           "paths": [
@@ -44,7 +44,7 @@
           "hosts": [
             "api.vkeys.cn"
           ],
-          "ms": 1173,
+          "ms": 6045,
           "name": "落月v3",
           "note": null,
           "paths": [
@@ -89,7 +89,7 @@
           "hosts": [
             "106.55.0.102"
           ],
-          "ms": 1202,
+          "ms": 493,
           "name": "baimusic QQ",
           "note": null,
           "paths": [
@@ -102,7 +102,7 @@
           "hosts": [
             "api.vkeys.cn"
           ],
-          "ms": 1128,
+          "ms": 1821,
           "name": "落月v2·试听兜底",
           "note": null,
           "paths": [
