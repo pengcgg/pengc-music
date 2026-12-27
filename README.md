@@ -37,16 +37,16 @@ GitHub Actions 每 6 小时自动跑一遍，结果直接提交回仓库。
 ## 当前状态
 
 <!--STATUS:START-->
-> 上次自动检测：2026-12-27T18:43:20+08:00 ｜ 上游：墨澜音乐源 v2.4.0（`local`）
+> 上次自动检测：2026-12-27T23:10:48+08:00 ｜ 上游：墨澜音乐源 v2.4.0（`aeeedc2`）
 > 后端存活：**5 / 18**
 
 | 平台 | 测试曲 | 可用 | 后端实测 |
 |---|---|---|---|
-| QQ音乐 (tx) | `0039MnYb0qxYhV` | 5/8 | 可用 QMCv2 QQ（269ms）<br>可用 落月v2（412ms）<br>可用 落月v3（396ms）<br>跳过 落月v2·全景声降级（无外部请求）<br>跳过 落月v3·全景声降级（无外部请求）<br>挂了 云记QQ(海堂)（https://musicserver.haitangw.cc/v1/ -> HTTP 522 / https://qt…）<br>可用 baimusic QQ（536ms）<br>可用 落月v2·试听兜底（318ms） |
+| QQ音乐 (tx) | `0039MnYb0qxYhV` | 5/8 | 可用 QMCv2 QQ（981ms）<br>可用 落月v2（1195ms）<br>可用 落月v3（1173ms）<br>跳过 落月v2·全景声降级（无外部请求）<br>跳过 落月v3·全景声降级（无外部请求）<br>挂了 云记QQ(海堂)（https://musicserver.haitangw.cc/v1/ -> 客户端授权校验失败，请重新打开 App 后…）<br>可用 baimusic QQ（1202ms）<br>可用 落月v2·试听兜底（1128ms） |
 | 网易云音乐 (wy) | `1426233208` | 0/1 | 挂了 ikun网易云（ikun网易云: 未知错误）<br>**本平台 0 存活：可能测试曲 ID 失效，未屏蔽任何后端** |
-| 酷我音乐 (kw) | `80081791` | 0/3 | 疑似地区限制 酷我主接口（酷我主接口: This resource is not available in your region or coun…）<br>跳过 HelloWorld KW 主API（无外部请求）<br>挂了 HelloWorld KW 备用API（HelloWorld KW 备用API: 未知错误）<br>**本平台 0 存活：可能测试曲 ID 失效，未屏蔽任何后端** |
+| 酷我音乐 (kw) | `80081791` | 0/3 | 挂了 酷我主接口（）<br>跳过 HelloWorld KW 主API（无外部请求）<br>挂了 HelloWorld KW 备用API（HelloWorld KW 备用API: 未知错误）<br>**本平台 0 存活：可能测试曲 ID 失效，未屏蔽任何后端** |
 | 酷狗音乐 (kg) | `337D5E77AA94AEFC88BD1D67544FA0B9` | 0/3 | 挂了 海堂KG（海堂KG: 无数据）<br>挂了 白姬KG（白姬KG: 无数据）<br>挂了 星海KG（获取星海服务器令牌失败，请检查网络后重试）<br>**本平台 0 存活：可能测试曲 ID 失效，未屏蔽任何后端** |
-| 咪咕音乐 (mg) | `60084600081` | 0/3 | 挂了 咪咕官方v2.4（官方v2.4 PQ: 歌曲下线暂不支持播放，敬请期待）<br>挂了 星海咪咕（获取星海服务器令牌失败，请检查网络后重试）<br>挂了 云记咪咕(海堂)（https://musicserver.haitangw.cc/v1/ -> HTTP 522 / https://qt…）<br>**本平台 0 存活：可能测试曲 ID 失效，未屏蔽任何后端** |
+| 咪咕音乐 (mg) | `60084600081` | 0/3 | 挂了 咪咕官方v2.4（官方v2.4 PQ: 歌曲下线暂不支持播放，敬请期待）<br>挂了 星海咪咕（获取星海服务器令牌失败，请检查网络后重试）<br>挂了 云记咪咕(海堂)（https://musicserver.haitangw.cc/v1/ -> 客户端授权校验失败，请重新打开 App 后…）<br>**本平台 0 存活：可能测试曲 ID 失效，未屏蔽任何后端** |
 | 汽水音乐 (qs) | （未配置） | 0/0 | 未配置测试曲，跳过（在 `config/config.json` 里填上就行） |
 | 汽水音乐(sd) (sd) | （未配置） | 0/0 | 未配置测试曲，跳过（在 `config/config.json` 里填上就行） |
 | JOOX音乐 (joox) | （未配置） | 0/0 | 未配置测试曲，跳过（在 `config/config.json` 里填上就行） |

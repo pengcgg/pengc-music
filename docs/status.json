@@ -8,7 +8,7 @@
     "file": "dist/墨澜_v2.4.0_存活版.js",
     "verified": true
   },
-  "generatedAt": "2026-12-27T18:43:20+08:00",
+  "generatedAt": "2026-12-27T23:10:48+08:00",
   "platforms": [
     {
       "alive": 5,
@@ -18,7 +18,7 @@
           "hosts": [
             "molan.guoyue2010.cn"
           ],
-          "ms": 269,
+          "ms": 981,
           "name": "QMCv2 QQ",
           "note": null,
           "paths": [
@@ -31,7 +31,7 @@
           "hosts": [
             "api.vkeys.cn"
           ],
-          "ms": 412,
+          "ms": 1195,
           "name": "落月v2",
           "note": null,
           "paths": [
@@ -44,7 +44,7 @@
           "hosts": [
             "api.vkeys.cn"
           ],
-          "ms": 396,
+          "ms": 1173,
           "name": "落月v3",
           "note": null,
           "paths": [
@@ -71,7 +71,7 @@
           "status": "skipped"
         },
         {
-          "error": "[tx] 云记QQ(海堂) 失败: https://musicserver.haitangw.cc/v1/ -> HTTP 522 | https://qt.haitangw.net/v1/ -> 客户端授权校验失败，请重新打开 App 后重试",
+          "error": "[tx] 云记QQ(海堂) 失败: https://musicserver.haitangw.cc/v1/ -> 客户端授权校验失败，请重新打开 App 后重试 | https://qt.haitangw.net/v1/ -> 客户端授权校验失败，请重新打开 App 后重试",
           "hosts": [
             "musicserver.haitangw.cc",
             "qt.haitangw.net"
@@ -89,7 +89,7 @@
           "hosts": [
             "106.55.0.102"
           ],
-          "ms": 536,
+          "ms": 1202,
           "name": "baimusic QQ",
           "note": null,
           "paths": [
@@ -102,7 +102,7 @@
           "hosts": [
             "api.vkeys.cn"
           ],
-          "ms": 318,
+          "ms": 1128,
           "name": "落月v2·试听兜底",
           "note": null,
           "paths": [
@@ -144,13 +144,13 @@
       "alive": 0,
       "backends": [
         {
-          "error": "[kw] 酷我主接口 失败: 酷我主接口: This resource is not available in your region or country due to copyright protection",
+          "error": "[kw] 酷我主接口 失败:",
           "hosts": [
             "nmobi.kuwo.cn"
           ],
           "ms": 0,
           "name": "酷我主接口",
-          "note": "疑似地区限制，需本机复测",
+          "note": null,
           "paths": [
             "/mobi.s"
           ],
@@ -266,7 +266,7 @@
           "status": "dead"
         },
         {
-          "error": "[mg] 云记咪咕(海堂) 失败: https://musicserver.haitangw.cc/v1/ -> HTTP 522 | https://qt.haitangw.net/v1/ -> 客户端授权校验失败，请重新打开 App 后重试",
+          "error": "[mg] 云记咪咕(海堂) 失败: https://musicserver.haitangw.cc/v1/ -> 客户端授权校验失败，请重新打开 App 后重试 | https://qt.haitangw.net/v1/ -> 客户端授权校验失败，请重新打开 App 后重试",
           "hosts": [
             "musicserver.haitangw.cc",
             "qt.haitangw.net"
@@ -320,7 +320,7 @@
     "total": 18
   },
   "upstream": {
-    "commit": "local",
+    "commit": "aeeedc2eb898d26a84012bd4ca608c9f7b997cfa",
     "file": "墨澜音乐源v2.4.0.js",
     "repo": "https://github.com/baiji6/molanyinyueyuan",
     "sha256": "0caf26e8d20b6546c0487c7f69701926b52140f3c0be5138580d7ceddfc8cc2e",
