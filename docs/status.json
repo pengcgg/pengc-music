@@ -1,14 +1,15 @@
 {
   "blockUrls": [
-    "musicserver.haitangw.cc",
     "qt.haitangw.net",
-    "verify.php"
+    "verify.php",
+    "yy.zddyr.top",
+    "yy1.zddyr.top"
   ],
   "generated": {
     "file": "dist/墨澜_v2.4.0_存活版.js",
     "verified": true
   },
-  "generatedAt": "2026-12-28T06:14:58+08:00",
+  "generatedAt": "2026-12-28T14:24:52+08:00",
   "platforms": [
     {
       "alive": 5,
@@ -18,7 +19,7 @@
           "hosts": [
             "molan.guoyue2010.cn"
           ],
-          "ms": 743,
+          "ms": 1107,
           "name": "QMCv2 QQ",
           "note": null,
           "paths": [
@@ -31,7 +32,7 @@
           "hosts": [
             "api.vkeys.cn"
           ],
-          "ms": 2488,
+          "ms": 1284,
           "name": "落月v2",
           "note": null,
           "paths": [
@@ -44,7 +45,7 @@
           "hosts": [
             "api.vkeys.cn"
           ],
-          "ms": 6045,
+          "ms": 1294,
           "name": "落月v3",
           "note": null,
           "paths": [
@@ -89,7 +90,7 @@
           "hosts": [
             "106.55.0.102"
           ],
-          "ms": 493,
+          "ms": 511,
           "name": "baimusic QQ",
           "note": null,
           "paths": [
@@ -102,7 +103,7 @@
           "hosts": [
             "api.vkeys.cn"
           ],
-          "ms": 1821,
+          "ms": 1297,
           "name": "落月v2·试听兜底",
           "note": null,
           "paths": [
@@ -186,33 +187,31 @@
       "total": 3
     },
     {
-      "alive": 0,
+      "alive": 1,
       "backends": [
         {
-          "error": "[kg] 海堂KG 失败: 海堂KG: 无数据",
-          "hosts": [
-            "musicserver.haitangw.cc"
-          ],
+          "error": null,
+          "hosts": [],
           "ms": 0,
           "name": "海堂KG",
           "note": null,
-          "paths": [
-            "/v1/music/resolve-url"
-          ],
-          "status": "dead"
+          "paths": [],
+          "status": "skipped"
         },
         {
-          "error": "[kg] 白姬KG 失败: 白姬KG: 无数据",
+          "error": null,
           "hosts": [
+            "musicserver.haitangw.cc",
             "103.79.184.97"
           ],
-          "ms": 0,
+          "ms": 5645,
           "name": "白姬KG",
           "note": null,
           "paths": [
+            "/v1/music/resolve-url",
             "/api/music/url"
           ],
-          "status": "dead"
+          "status": "alive"
         },
         {
           "error": "[kg] 星海KG 失败: 获取星海服务器令牌失败，请检查网络后重试",
@@ -231,7 +230,7 @@
       ],
       "key": "kg",
       "name": "酷狗音乐",
-      "status": "none",
+      "status": "alive",
       "testSong": "337D5E77AA94AEFC88BD1D67544FA0B9",
       "total": 3
     },
@@ -315,7 +314,7 @@
     }
   ],
   "summary": {
-    "alive": 5,
+    "alive": 6,
     "platforms": 8,
     "total": 18
   },
