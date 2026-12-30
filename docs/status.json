@@ -1,6 +1,6 @@
 {
   "blockUrls": [
-    "app.c.nf.migu.cn",
+    "api.vkeys.cn/music/tencent/song/link",
     "musicserver.haitangw.cc",
     "qt.haitangw.net",
     "verify.php"
@@ -9,17 +9,17 @@
     "file": "dist/墨澜_v2.4.0_存活版.js",
     "verified": true
   },
-  "generatedAt": "2026-12-30T03:56:44+08:00",
+  "generatedAt": "2026-12-30T14:20:32+08:00",
   "platforms": [
     {
-      "alive": 5,
+      "alive": 3,
       "backends": [
         {
           "error": null,
           "hosts": [
             "molan.guoyue2010.cn"
           ],
-          "ms": 1132,
+          "ms": 594,
           "name": "QMCv2 QQ",
           "note": null,
           "paths": [
@@ -32,7 +32,7 @@
           "hosts": [
             "api.vkeys.cn"
           ],
-          "ms": 12987,
+          "ms": 3818,
           "name": "落月v2",
           "note": null,
           "paths": [
@@ -41,17 +41,17 @@
           "status": "alive"
         },
         {
-          "error": null,
+          "error": "[tx] 落月v3 失败: 落月v3: 系统运行异常：Redis异常，请联系管理员。",
           "hosts": [
             "api.vkeys.cn"
           ],
-          "ms": 12961,
+          "ms": 0,
           "name": "落月v3",
           "note": null,
           "paths": [
             "/music/tencent/song/link"
           ],
-          "status": "alive"
+          "status": "dead"
         },
         {
           "error": null,
@@ -90,7 +90,7 @@
           "hosts": [
             "106.55.0.102"
           ],
-          "ms": 520,
+          "ms": 982,
           "name": "baimusic QQ",
           "note": null,
           "paths": [
@@ -99,17 +99,17 @@
           "status": "alive"
         },
         {
-          "error": null,
+          "error": "[tx] 落月v2·试听兜底 失败: 落月v2: 系统运行错误！Undefined property: stdClass::$data在/opt/app/Utils/Music/Tencent/TencentMusic.php中的第217行。",
           "hosts": [
             "api.vkeys.cn"
           ],
-          "ms": 13116,
+          "ms": 0,
           "name": "落月v2·试听兜底",
           "note": null,
           "paths": [
             "/v2/music/tencent/geturl"
           ],
-          "status": "alive"
+          "status": "dead"
         }
       ],
       "key": "tx",
@@ -145,13 +145,13 @@
       "alive": 0,
       "backends": [
         {
-          "error": "[kw] 酷我主接口 失败:",
+          "error": "[kw] 酷我主接口 失败: 酷我主接口: This resource is not available in your region or country due to copyright protection",
           "hosts": [
             "nmobi.kuwo.cn"
           ],
           "ms": 0,
           "name": "酷我主接口",
-          "note": null,
+          "note": "疑似地区限制，需本机复测",
           "paths": [
             "/mobi.s"
           ],
@@ -187,7 +187,7 @@
       "total": 3
     },
     {
-      "alive": 2,
+      "alive": 0,
       "backends": [
         {
           "error": "[kg] 海堂KG 失败: 海堂KG: 无数据",
@@ -203,41 +203,41 @@
           "status": "dead"
         },
         {
-          "error": null,
+          "error": "[kg] 白姬KG 失败: 白姬KG: 无数据",
           "hosts": [
             "103.79.184.97"
           ],
-          "ms": 2085,
+          "ms": 0,
           "name": "白姬KG",
           "note": null,
           "paths": [
             "/api/music/url"
           ],
-          "status": "alive"
+          "status": "dead"
         },
         {
-          "error": null,
+          "error": "[kg] 星海KG 失败: 获取星海服务器令牌失败，请检查网络后重试",
           "hosts": [
             "yy1.zddyr.top",
             "yy.zddyr.top"
           ],
-          "ms": 1309,
+          "ms": 0,
           "name": "星海KG",
           "note": null,
           "paths": [
             "/lx/api/token.php"
           ],
-          "status": "alive"
+          "status": "dead"
         }
       ],
       "key": "kg",
       "name": "酷狗音乐",
-      "status": "alive",
+      "status": "none",
       "testSong": "337D5E77AA94AEFC88BD1D67544FA0B9",
       "total": 3
     },
     {
-      "alive": 1,
+      "alive": 0,
       "backends": [
         {
           "error": "[mg] 咪咕官方v2.4 失败: 官方v2.4 PQ: 歌曲下线暂不支持播放，敬请期待",
@@ -253,18 +253,18 @@
           "status": "dead"
         },
         {
-          "error": null,
+          "error": "[mg] 星海咪咕 失败: 获取星海服务器令牌失败，请检查网络后重试",
           "hosts": [
             "yy1.zddyr.top",
             "yy.zddyr.top"
           ],
-          "ms": 1576,
+          "ms": 0,
           "name": "星海咪咕",
           "note": null,
           "paths": [
             "/lx/api/token.php"
           ],
-          "status": "alive"
+          "status": "dead"
         },
         {
           "error": "[mg] 云记咪咕(海堂) 失败: https://musicserver.haitangw.cc/v1/ -> 客户端授权校验失败，请重新打开 App 后重试 | https://qt.haitangw.net/v1/ -> 客户端授权校验失败，请重新打开 App 后重试",
@@ -283,7 +283,7 @@
       ],
       "key": "mg",
       "name": "咪咕音乐",
-      "status": "alive",
+      "status": "none",
       "testSong": "60084600081",
       "total": 3
     },
@@ -316,7 +316,7 @@
     }
   ],
   "summary": {
-    "alive": 8,
+    "alive": 3,
     "platforms": 8,
     "total": 18
   },
