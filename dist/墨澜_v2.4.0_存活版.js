@@ -8,7 +8,7 @@
  * 想自己加东西：就在下面这个 MOLAN_KIT 对象里改，原脚本代码没动。
  * =================================================================== */
 var MOLAN_KIT = {
-  blockUrls: ["musicserver.haitangw.cc","qt.haitangw.net","verify.php"],
+  blockUrls: ["103.79.184.97","api.vkeys.cn/music/tencent/song/link","app.c.nf.migu.cn","musicserver.haitangw.cc","qt.haitangw.net","verify.php"],
   urlRewrite: {
     // 'http://175.27.166.236:8928': 'http://你的IP:端口',
     // 'http://molan.guoyue2010.cn': 'http://你的反代域名',
