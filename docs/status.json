@@ -1,5 +1,6 @@
 {
   "blockUrls": [
+    "103.79.184.97",
     "api.vkeys.cn",
     "musicserver.haitangw.cc",
     "qt.haitangw.net",
@@ -9,7 +10,7 @@
     "file": "dist/墨澜_v2.4.0_存活版.js",
     "verified": true
   },
-  "generatedAt": "2027-01-01T07:36:06+08:00",
+  "generatedAt": "2027-01-01T14:51:58+08:00",
   "platforms": [
     {
       "alive": 2,
@@ -19,7 +20,7 @@
           "hosts": [
             "molan.guoyue2010.cn"
           ],
-          "ms": 2764,
+          "ms": 2354,
           "name": "QMCv2 QQ",
           "note": null,
           "paths": [
@@ -72,7 +73,7 @@
           "status": "skipped"
         },
         {
-          "error": "[tx] 云记QQ(海堂) 失败: https://musicserver.haitangw.cc/v1/ -> 客户端授权校验失败，请重新打开 App 后重试 | https://qt.haitangw.net/v1/ -> 请求超时 10000ms",
+          "error": "[tx] 云记QQ(海堂) 失败: https://musicserver.haitangw.cc/v1/ -> HTTP 522 | https://qt.haitangw.net/v1/ -> 客户端授权校验失败，请重新打开 App 后重试",
           "hosts": [
             "musicserver.haitangw.cc",
             "qt.haitangw.net"
@@ -90,7 +91,7 @@
           "hosts": [
             "106.55.0.102"
           ],
-          "ms": 480,
+          "ms": 429,
           "name": "baimusic QQ",
           "note": null,
           "paths": [
@@ -145,26 +146,26 @@
       "alive": 0,
       "backends": [
         {
-          "error": "[kw] 酷我主接口 失败: 酷我主接口: This resource is not available in your region or country due to copyright protection",
+          "error": null,
+          "hosts": [],
+          "ms": 0,
+          "name": "酷我主接口",
+          "note": null,
+          "paths": [],
+          "status": "skipped"
+        },
+        {
+          "error": "[kw] HelloWorld KW 主API 失败: HelloWorld KW 主API: 不支持音质",
           "hosts": [
             "nmobi.kuwo.cn"
           ],
           "ms": 0,
-          "name": "酷我主接口",
-          "note": "疑似地区限制，需本机复测",
+          "name": "HelloWorld KW 主API",
+          "note": null,
           "paths": [
             "/mobi.s"
           ],
           "status": "dead"
-        },
-        {
-          "error": null,
-          "hosts": [],
-          "ms": 0,
-          "name": "HelloWorld KW 主API",
-          "note": null,
-          "paths": [],
-          "status": "skipped"
         },
         {
           "error": "[kw] HelloWorld KW 备用API 失败: HelloWorld KW 备用API: 未知错误",
@@ -187,7 +188,7 @@
       "total": 3
     },
     {
-      "alive": 2,
+      "alive": 1,
       "backends": [
         {
           "error": "[kg] 海堂KG 失败: 海堂KG: 无数据",
@@ -203,17 +204,17 @@
           "status": "dead"
         },
         {
-          "error": null,
+          "error": "[kg] 白姬KG 失败: 白姬KG: 无数据",
           "hosts": [
             "103.79.184.97"
           ],
-          "ms": 1146,
+          "ms": 0,
           "name": "白姬KG",
           "note": null,
           "paths": [
             "/api/music/url"
           ],
-          "status": "alive"
+          "status": "dead"
         },
         {
           "error": null,
@@ -221,7 +222,7 @@
             "yy1.zddyr.top",
             "yy.zddyr.top"
           ],
-          "ms": 1198,
+          "ms": 546,
           "name": "星海KG",
           "note": null,
           "paths": [
@@ -267,7 +268,7 @@
           "status": "dead"
         },
         {
-          "error": "[mg] 云记咪咕(海堂) 失败: https://musicserver.haitangw.cc/v1/ -> 客户端授权校验失败，请重新打开 App 后重试 | https://qt.haitangw.net/v1/ -> 客户端授权校验失败，请重新打开 App 后重试",
+          "error": "[mg] 云记咪咕(海堂) 失败: https://musicserver.haitangw.cc/v1/ -> 客户端授权校验失败，请重新打开 App 后重试 | https://qt.haitangw.net/v1/ -> 请求超时 10000ms",
           "hosts": [
             "musicserver.haitangw.cc",
             "qt.haitangw.net"
@@ -316,7 +317,7 @@
     }
   ],
   "summary": {
-    "alive": 4,
+    "alive": 3,
     "platforms": 8,
     "total": 18
   },
