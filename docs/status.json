@@ -1,5 +1,6 @@
 {
   "blockUrls": [
+    "103.79.184.97",
     "api.vkeys.cn",
     "musicserver.haitangw.cc",
     "qt.haitangw.net",
@@ -9,7 +10,7 @@
     "file": "dist/墨澜_v2.4.0_存活版.js",
     "verified": true
   },
-  "generatedAt": "2027-01-02T14:08:01+08:00",
+  "generatedAt": "2027-01-02T21:40:43+08:00",
   "platforms": [
     {
       "alive": 2,
@@ -19,7 +20,7 @@
           "hosts": [
             "molan.guoyue2010.cn"
           ],
-          "ms": 815,
+          "ms": 793,
           "name": "QMCv2 QQ",
           "note": null,
           "paths": [
@@ -41,7 +42,7 @@
           "status": "dead"
         },
         {
-          "error": "[tx] 落月v3 失败: 请求超时 12000ms",
+          "error": "[tx] 落月v3 失败: 落月v3: 响应不是 JSON（HTTP 500）",
           "hosts": [
             "api.vkeys.cn"
           ],
@@ -90,7 +91,7 @@
           "hosts": [
             "106.55.0.102"
           ],
-          "ms": 1137,
+          "ms": 534,
           "name": "baimusic QQ",
           "note": null,
           "paths": [
@@ -99,7 +100,7 @@
           "status": "alive"
         },
         {
-          "error": "[tx] 落月v2·试听兜底 失败: 请求超时 12000ms",
+          "error": "[tx] 落月v2·试听兜底 失败: 落月v2: 响应不是 JSON（HTTP 404）",
           "hosts": [
             "api.vkeys.cn"
           ],
@@ -145,13 +146,13 @@
       "alive": 0,
       "backends": [
         {
-          "error": "[kw] 酷我主接口 失败: 酷我主接口: This resource is not available in your region or country due to copyright protection",
+          "error": "[kw] 酷我主接口 失败:",
           "hosts": [
             "nmobi.kuwo.cn"
           ],
           "ms": 0,
           "name": "酷我主接口",
-          "note": "疑似地区限制，需本机复测",
+          "note": null,
           "paths": [
             "/mobi.s"
           ],
@@ -187,7 +188,7 @@
       "total": 3
     },
     {
-      "alive": 0,
+      "alive": 1,
       "backends": [
         {
           "error": "[kg] 海堂KG 失败: 海堂KG: 无数据",
@@ -216,23 +217,23 @@
           "status": "dead"
         },
         {
-          "error": "[kg] 星海KG 失败: 星海KG: 统一上游请求失败：upstream HTTP 403",
+          "error": null,
           "hosts": [
             "yy1.zddyr.top",
             "yy.zddyr.top"
           ],
-          "ms": 0,
+          "ms": 1170,
           "name": "星海KG",
           "note": null,
           "paths": [
             "/lx/api/token.php"
           ],
-          "status": "dead"
+          "status": "alive"
         }
       ],
       "key": "kg",
       "name": "酷狗音乐",
-      "status": "none",
+      "status": "alive",
       "testSong": "337D5E77AA94AEFC88BD1D67544FA0B9",
       "total": 3
     },
@@ -316,7 +317,7 @@
     }
   ],
   "summary": {
-    "alive": 2,
+    "alive": 3,
     "platforms": 8,
     "total": 18
   },
