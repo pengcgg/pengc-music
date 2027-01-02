@@ -1,17 +1,15 @@
 {
   "blockUrls": [
-    "api.vkeys.cn/music/tencent/song/link",
+    "api.vkeys.cn",
     "musicserver.haitangw.cc",
     "qt.haitangw.net",
-    "verify.php",
-    "yy.zddyr.top",
-    "yy1.zddyr.top"
+    "verify.php"
   ],
   "generated": {
     "file": "dist/墨澜_v2.4.0_存活版.js",
     "verified": true
   },
-  "generatedAt": "2027-01-02T03:51:31+08:00",
+  "generatedAt": "2027-01-02T14:08:01+08:00",
   "platforms": [
     {
       "alive": 2,
@@ -21,7 +19,7 @@
           "hosts": [
             "molan.guoyue2010.cn"
           ],
-          "ms": 811,
+          "ms": 815,
           "name": "QMCv2 QQ",
           "note": null,
           "paths": [
@@ -89,27 +87,29 @@
         },
         {
           "error": null,
-          "hosts": [],
-          "ms": 0,
+          "hosts": [
+            "106.55.0.102"
+          ],
+          "ms": 1137,
           "name": "baimusic QQ",
           "note": null,
-          "paths": [],
-          "status": "skipped"
+          "paths": [
+            "/baimusic/qqhoturl.php"
+          ],
+          "status": "alive"
         },
         {
-          "error": null,
+          "error": "[tx] 落月v2·试听兜底 失败: 请求超时 12000ms",
           "hosts": [
-            "106.55.0.102",
             "api.vkeys.cn"
           ],
-          "ms": 24340,
+          "ms": 0,
           "name": "落月v2·试听兜底",
           "note": null,
           "paths": [
-            "/baimusic/qqhoturl.php",
             "/v2/music/tencent/geturl"
           ],
-          "status": "alive"
+          "status": "dead"
         }
       ],
       "key": "tx",
@@ -187,7 +187,7 @@
       "total": 3
     },
     {
-      "alive": 1,
+      "alive": 0,
       "backends": [
         {
           "error": "[kg] 海堂KG 失败: 海堂KG: 无数据",
@@ -203,17 +203,17 @@
           "status": "dead"
         },
         {
-          "error": null,
+          "error": "[kg] 白姬KG 失败: 白姬KG: 无数据",
           "hosts": [
             "103.79.184.97"
           ],
-          "ms": 918,
+          "ms": 0,
           "name": "白姬KG",
           "note": null,
           "paths": [
             "/api/music/url"
           ],
-          "status": "alive"
+          "status": "dead"
         },
         {
           "error": "[kg] 星海KG 失败: 星海KG: 统一上游请求失败：upstream HTTP 403",
@@ -232,7 +232,7 @@
       ],
       "key": "kg",
       "name": "酷狗音乐",
-      "status": "alive",
+      "status": "none",
       "testSong": "337D5E77AA94AEFC88BD1D67544FA0B9",
       "total": 3
     },
@@ -253,7 +253,7 @@
           "status": "dead"
         },
         {
-          "error": "[mg] 星海咪咕 失败: 星海咪咕: 统一上游请求失败：upstream HTTP 503",
+          "error": "[mg] 星海咪咕 失败: 星海咪咕: 统一上游请求失败：upstream HTTP 502",
           "hosts": [
             "yy1.zddyr.top",
             "yy.zddyr.top"
@@ -316,7 +316,7 @@
     }
   ],
   "summary": {
-    "alive": 3,
+    "alive": 2,
     "platforms": 8,
     "total": 18
   },
